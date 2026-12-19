@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #070a16; color: #f2f4fb; font-family: system-ui, sans-serif; }
+.top { padding: 16px; font-weight: 700; color: #ffc83d; border-bottom: 1px solid #27305a; }
+.hero { padding: 48px 16px; text-align: center; }
+.hero h1 { color: #ff8a3d; margin: 0 0 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; padding: 16px; }
+.card { background: #101733; border: 1px solid #27305a; border-radius: 14px; padding: 16px; }
+.card b { color: #ff8a3d; }
